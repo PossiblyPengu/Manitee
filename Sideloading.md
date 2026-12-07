@@ -16,30 +16,26 @@ The result is `build/Manitee.ipa`.
 
 ### With GitHub Actions
 
-Push the project to GitHub, open **Actions → Build unsigned IPA → Run workflow**, then download `Manitee.ipa` from the run's **Artifacts** section. The workflow uses an unsigned `iphoneos` archive and the `macos-26` runner.
+Push the project to GitHub, open **Actions → Build unsigned IPA → Run workflow**, then download `Manitee.ipa` from the run's **Artifacts** section. The workflow uses an unsigned `iphoneos` build and the `macos-26` runner.
 
 ## Add the source to AltStore and SideStore
 
-The source file is [`source.json`](source.json). Once the project is on GitHub as `PossiblyPengu/Manitee`, its address is:
+The source is live at:
 
 ```text
 https://raw.githubusercontent.com/PossiblyPengu/Manitee/main/source.json
 ```
 
-The address is fixed by that repository name. If the repository has another name or owner, change the two GitHub URLs in `source.json` and the address above.
+It lists `com.manitee.app` and points to the latest `Manitee.ipa` release. The address is fixed by the `PossiblyPengu/Manitee` repository name. If the repository has another name or owner, change the GitHub URLs in [`source.json`](source.json) and the address above.
 
-The source lists `com.manitee.app` and points to the `Manitee.ipa` release asset. Until the first release exists, the entry has no downloadable IPA and `size` is 0. Publish it once:
-
-1. On GitHub, open **Actions → Publish Manitee source → Run workflow**.
-2. Enter version `1.0` and build `1`.
-3. The workflow builds the unsigned IPA, creates the `v1.0` release, records its size in `source.json`, and commits the updated source.
-
-Then add the source address:
+To add it:
 
 - **AltStore Classic:** open the **Browse** tab, tap **Sources**, tap **+**, and paste the address.
 - **SideStore:** open the **Sources** tab, tap **+**, and paste the address.
 
-Manitee then appears in the source, and AltStore or SideStore signs it with your Apple ID. Future releases run the same workflow with a new version and build number.
+Manitee then appears in the source, and AltStore or SideStore signs it with your Apple ID.
+
+When you ship a new build, update `version` and `buildVersion` in `source.json` and push to `main`. The **Publish Manitee source** workflow rebuilds the IPA, replaces the release asset, records its size, and commits the updated source. To publish a version manually, run **Actions → Publish Manitee source → Run workflow** with that version and build number.
 
 ## Install with AltStore
 
