@@ -12,50 +12,50 @@
 			containerPortal = 0A0000000000000000000001 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 0A0000000000000000000006;
-			remoteInfo = Matinee;
+			remoteInfo = Manitee;
 		};
 		0A0000000000000000000031 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 0A0000000000000000000001 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 0A0000000000000000000006;
-			remoteInfo = Matinee;
+			remoteInfo = Manitee;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		0A0000000000000000000003 /* Matinee.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Matinee.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		0A0000000000000000000023 /* MatineeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MatineeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		0A0000000000000000000033 /* MatineeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MatineeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0A0000000000000000000003 /* Manitee.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Manitee.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0A0000000000000000000023 /* ManiteeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ManiteeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0A0000000000000000000033 /* ManiteeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ManiteeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		0A0000000000000000000011 /* Exceptions for "Matinee" folder in "Matinee" target */ = {
+		0A0000000000000000000011 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 0A0000000000000000000006 /* Matinee */;
+			target = 0A0000000000000000000006 /* Manitee */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		0A0000000000000000000005 /* Matinee */ = {
+		0A0000000000000000000005 /* Manitee */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				0A0000000000000000000011 /* Exceptions for "Matinee" folder in "Matinee" target */,
+				0A0000000000000000000011 /* PBXFileSystemSynchronizedBuildFileExceptionSet */,
 			);
-			path = Matinee;
+			path = Manitee;
 			sourceTree = "<group>";
 		};
-		0A0000000000000000000025 /* MatineeTests */ = {
+		0A0000000000000000000025 /* ManiteeTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = MatineeTests;
+			path = ManiteeTests;
 			sourceTree = "<group>";
 		};
-		0A0000000000000000000035 /* MatineeUITests */ = {
+		0A0000000000000000000035 /* ManiteeUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = MatineeUITests;
+			path = ManiteeUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -88,9 +88,9 @@
 		0A0000000000000000000002 = {
 			isa = PBXGroup;
 			children = (
-				0A0000000000000000000005 /* Matinee */,
-				0A0000000000000000000025 /* MatineeTests */,
-				0A0000000000000000000035 /* MatineeUITests */,
+				0A0000000000000000000005 /* Manitee */,
+				0A0000000000000000000025 /* ManiteeTests */,
+				0A0000000000000000000035 /* ManiteeUITests */,
 				0A0000000000000000000004 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -98,9 +98,9 @@
 		0A0000000000000000000004 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				0A0000000000000000000003 /* Matinee.app */,
-				0A0000000000000000000023 /* MatineeTests.xctest */,
-				0A0000000000000000000033 /* MatineeUITests.xctest */,
+				0A0000000000000000000003 /* Manitee.app */,
+				0A0000000000000000000023 /* ManiteeTests.xctest */,
+				0A0000000000000000000033 /* ManiteeUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -108,9 +108,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		0A0000000000000000000006 /* Matinee */ = {
+		0A0000000000000000000006 /* Manitee */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 0A000000000000000000000E /* Build configuration list for PBXNativeTarget "Matinee" */;
+			buildConfigurationList = 0A000000000000000000000E /* Build configuration list for PBXNativeTarget "Manitee" */;
 			buildPhases = (
 				0A0000000000000000000007 /* Sources */,
 				0A0000000000000000000008 /* Frameworks */,
@@ -121,18 +121,19 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				0A0000000000000000000005 /* Matinee */,
+				0A0000000000000000000005 /* Manitee */,
 			);
-			name = Matinee;
+			name = Manitee;
 			packageProductDependencies = (
+				B6ABEF3EDCEBD431F2EF3625 /* GoogleCastDynamic */,
 			);
-			productName = Matinee;
-			productReference = 0A0000000000000000000003 /* Matinee.app */;
+			productName = Manitee;
+			productReference = 0A0000000000000000000003 /* Manitee.app */;
 			productType = "com.apple.product-type.application";
 		};
-		0A0000000000000000000026 /* MatineeTests */ = {
+		0A0000000000000000000026 /* ManiteeTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 0A000000000000000000002E /* Build configuration list for PBXNativeTarget "MatineeTests" */;
+			buildConfigurationList = 0A000000000000000000002E /* Build configuration list for PBXNativeTarget "ManiteeTests" */;
 			buildPhases = (
 				0A0000000000000000000027 /* Sources */,
 				0A0000000000000000000028 /* Frameworks */,
@@ -144,18 +145,18 @@
 				0A0000000000000000000022 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				0A0000000000000000000025 /* MatineeTests */,
+				0A0000000000000000000025 /* ManiteeTests */,
 			);
-			name = MatineeTests;
+			name = ManiteeTests;
 			packageProductDependencies = (
 			);
-			productName = MatineeTests;
-			productReference = 0A0000000000000000000023 /* MatineeTests.xctest */;
+			productName = ManiteeTests;
+			productReference = 0A0000000000000000000023 /* ManiteeTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		0A0000000000000000000036 /* MatineeUITests */ = {
+		0A0000000000000000000036 /* ManiteeUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 0A000000000000000000003E /* Build configuration list for PBXNativeTarget "MatineeUITests" */;
+			buildConfigurationList = 0A000000000000000000003E /* Build configuration list for PBXNativeTarget "ManiteeUITests" */;
 			buildPhases = (
 				0A0000000000000000000037 /* Sources */,
 				0A0000000000000000000038 /* Frameworks */,
@@ -167,13 +168,13 @@
 				0A0000000000000000000032 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				0A0000000000000000000035 /* MatineeUITests */,
+				0A0000000000000000000035 /* ManiteeUITests */,
 			);
-			name = MatineeUITests;
+			name = ManiteeUITests;
 			packageProductDependencies = (
 			);
-			productName = MatineeUITests;
-			productReference = 0A0000000000000000000033 /* MatineeUITests.xctest */;
+			productName = ManiteeUITests;
+			productReference = 0A0000000000000000000033 /* ManiteeUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -199,7 +200,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 0A000000000000000000000A /* Build configuration list for PBXProject "Matinee" */;
+			buildConfigurationList = 0A000000000000000000000A /* Build configuration list for PBXProject "Manitee" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -208,14 +209,17 @@
 			);
 			mainGroup = 0A0000000000000000000002;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				275D43C7756CFEADA712EC00 /* XCRemoteSwiftPackageReference "google-cast-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 0A0000000000000000000004 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				0A0000000000000000000006 /* Matinee */,
-				0A0000000000000000000026 /* MatineeTests */,
-				0A0000000000000000000036 /* MatineeUITests */,
+				0A0000000000000000000006 /* Manitee */,
+				0A0000000000000000000026 /* ManiteeTests */,
+				0A0000000000000000000036 /* ManiteeUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -271,12 +275,12 @@
 /* Begin PBXTargetDependency section */
 		0A0000000000000000000022 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 0A0000000000000000000006 /* Matinee */;
+			target = 0A0000000000000000000006 /* Manitee */;
 			targetProxy = 0A0000000000000000000021 /* PBXContainerItemProxy */;
 		};
 		0A0000000000000000000032 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 0A0000000000000000000006 /* Matinee */;
+			target = 0A0000000000000000000006 /* Manitee */;
 			targetProxy = 0A0000000000000000000031 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -410,7 +414,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = Matinee/Info.plist;
+				INFOPLIST_FILE = Manitee/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -422,7 +426,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.organizationName.Matinee;
+				PRODUCT_BUNDLE_IDENTIFIER = com.manitee.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
@@ -443,7 +447,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = Matinee/Info.plist;
+				INFOPLIST_FILE = Manitee/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -455,7 +459,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.organizationName.Matinee;
+				PRODUCT_BUNDLE_IDENTIFIER = com.manitee.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
@@ -476,12 +480,12 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.organizationName.MatineeTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.organizationName.ManiteeTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Matinee.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Matinee";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Manitee.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Manitee";
 			};
 			name = Debug;
 		};
@@ -494,12 +498,12 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.organizationName.MatineeTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.organizationName.ManiteeTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Matinee.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Matinee";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Manitee.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Manitee";
 			};
 			name = Release;
 		};
@@ -511,12 +515,12 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.organizationName.MatineeUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.organizationName.ManiteeUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = Matinee;
+				TEST_TARGET_NAME = Manitee;
 			};
 			name = Debug;
 		};
@@ -528,19 +532,19 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.organizationName.MatineeUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.organizationName.ManiteeUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = Matinee;
+				TEST_TARGET_NAME = Manitee;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		0A000000000000000000000A /* Build configuration list for PBXProject "Matinee" */ = {
+		0A000000000000000000000A /* Build configuration list for PBXProject "Manitee" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				0A000000000000000000000B /* Debug */,
@@ -549,7 +553,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		0A000000000000000000000E /* Build configuration list for PBXNativeTarget "Matinee" */ = {
+		0A000000000000000000000E /* Build configuration list for PBXNativeTarget "Manitee" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				0A000000000000000000000F /* Debug */,
@@ -558,7 +562,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		0A000000000000000000002E /* Build configuration list for PBXNativeTarget "MatineeTests" */ = {
+		0A000000000000000000002E /* Build configuration list for PBXNativeTarget "ManiteeTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				0A000000000000000000002F /* Debug */,
@@ -567,7 +571,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		0A000000000000000000003E /* Build configuration list for PBXNativeTarget "MatineeUITests" */ = {
+		0A000000000000000000003E /* Build configuration list for PBXNativeTarget "ManiteeUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				0A000000000000000000003F /* Debug */,
@@ -577,6 +581,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		275D43C7756CFEADA712EC00 /* XCRemoteSwiftPackageReference "google-cast-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googlecast/google-cast-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.8.6;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B6ABEF3EDCEBD431F2EF3625 /* GoogleCastDynamic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 275D43C7756CFEADA712EC00 /* XCRemoteSwiftPackageReference "google-cast-ios-sdk" */;
+			productName = GoogleCastDynamic;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 0A0000000000000000000001 /* Project object */;
 }

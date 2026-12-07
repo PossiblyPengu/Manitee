@@ -1,11 +1,11 @@
 //
-//  MatineeUITests.swift
-//  MatineeUITests
+//  ManiteeUITests.swift
+//  ManiteeUITests
 //
 
 import XCTest
 
-final class MatineeUITests: XCTestCase {
+final class ManiteeUITests: XCTestCase {
 
     override func setUpWithError() throws {
         // In UI tests it is usually best to stop immediately when a failure occurs.

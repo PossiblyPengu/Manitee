@@ -1,0 +1,101 @@
+name: Publish Manitee source
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version, matching CFBundleShortVersionString (1.0)"
+        required: true
+        default: "1.0"
+      build:
+        description: "Build, matching CFBundleVersion (1)"
+        required: true
+        default: "1"
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || github.actor != 'github-actions[bot]'
+    runs-on: macos-26
+
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Read the version
+        id: version
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            VERSION="${{ inputs.version }}"
+            BUILD="${{ inputs.build }}"
+          else
+            VERSION="$(/usr/bin/python3 -c 'import json; print(json.load(open("source.json"))["apps"][0]["versions"][0]["version"])')"
+            BUILD="$(/usr/bin/python3 -c 'import json; print(json.load(open("source.json"))["apps"][0]["versions"][0]["buildVersion"])')"
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "build=$BUILD" >> "$GITHUB_OUTPUT"
+
+      - name: Build the unsigned IPA
+        run: bash Scripts/build-unsigned-ipa.sh
+
+      - name: Release the IPA and update the source
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ steps.version.outputs.version }}
+          BUILD: ${{ steps.version.outputs.build }}
+        run: |
+          set -euo pipefail
+
+          TAG="v$VERSION"
+          SIZE="$(stat -f%z build/Manitee.ipa)"
+          DATE="$(date -u +"%Y-%m-%dT%H:%M:%SZ")"
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" build/Manitee.ipa --clobber
+          else
+            gh release create "$TAG" build/Manitee.ipa \
+              --title "Manitee $VERSION" \
+              --notes "Manitee $VERSION"
+          fi
+
+          export TAG SIZE DATE
+          /usr/bin/python3 - <<'PY'
+import json
+import os
+
+with open("source.json", "r", encoding="utf-8") as handle:
+    source = json.load(handle)
+
+release = source["apps"][0]["versions"][0]
+release["version"] = os.environ["VERSION"]
+release["buildVersion"] = os.environ["BUILD"]
+release["marketingVersion"] = os.environ["VERSION"]
+release["date"] = os.environ["DATE"]
+release["size"] = int(os.environ["SIZE"])
+release["downloadURL"] = (
+    "https://github.com/PossiblyPengu/Manitee/releases/download/"
+    + os.environ["TAG"]
+    + "/Manitee.ipa"
+)
+
+with open("source.json", "w", encoding="utf-8") as handle:
+    json.dump(source, handle, indent=2)
+    handle.write("\n")
+PY
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add source.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish Manitee $VERSION"
+            git push origin main
+          fi

@@ -1,0 +1,45 @@
+name: Build unsigned IPA
+
+on:
+  workflow_dispatch:
+
+jobs:
+  unsigned-ipa:
+    runs-on: macos-26
+
+    steps:
+      - name: Check out Manitee
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build unsigned IPA
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -project Manitee.xcodeproj \
+            -scheme Manitee \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination "generic/platform=iOS" \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+          mkdir -p "$RUNNER_TEMP/Payload"
+          ditto \
+            "$RUNNER_TEMP/DerivedData/Build/Products/Release-iphoneos/Manitee.app" \
+            "$RUNNER_TEMP/Payload/Manitee.app"
+          cd "$RUNNER_TEMP"
+          /usr/bin/zip -qry Manitee.ipa Payload
+          rm -rf Payload
+          ls -lh Manitee.ipa
+
+      - name: Upload the IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: Manitee-unsigned-ipa
+          path: ${{ runner.temp }}/Manitee.ipa
+          if-no-files-found: error

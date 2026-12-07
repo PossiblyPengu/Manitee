@@ -2,3 +2,7 @@
 xcuserdata/
 build/
 DerivedData/
+
+*.ipa
+*.xcarchive
+Export/

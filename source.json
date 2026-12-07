@@ -1,0 +1,41 @@
+{
+  "name": "Manitee",
+  "subtitle": "Your addons, on the big screen.",
+  "description": "Manitee brings your Stremio addons, Stremio library and Chromecast together in a dark, cinema-style app.",
+  "iconURL": "https://raw.githubusercontent.com/PossiblyPengu/Manitee/main/Manitee/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+  "website": "https://github.com/PossiblyPengu/Manitee",
+  "tintColor": "#F0B45C",
+  "featuredApps": [
+    "com.manitee.app"
+  ],
+  "apps": [
+    {
+      "name": "Manitee",
+      "bundleIdentifier": "com.manitee.app",
+      "developerName": "PossiblyPengu",
+      "subtitle": "Your addons, on the big screen.",
+      "localizedDescription": "Manitee brings your Stremio addons, Stremio library and Chromecast together in a dark, cinema-style app. Sign in to Stremio in Settings to sync your saved movies and series.",
+      "iconURL": "https://raw.githubusercontent.com/PossiblyPengu/Manitee/main/Manitee/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#F0B45C",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "marketingVersion": "1.0",
+          "date": "2026-12-07",
+          "localizedDescription": "Initial release.",
+          "downloadURL": "https://github.com/PossiblyPengu/Manitee/releases/download/v1.0/Manitee.ipa",
+          "size": 0,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Manitee uses the local network to find Chromecast and Google TV devices on your Wi-Fi."
+        }
+      }
+    }
+  ]
+}

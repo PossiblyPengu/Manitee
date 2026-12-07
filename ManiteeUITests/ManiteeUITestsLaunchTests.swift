@@ -1,11 +1,11 @@
 //
-//  MatineeUITestsLaunchTests.swift
-//  MatineeUITests
+//  ManiteeUITestsLaunchTests.swift
+//  ManiteeUITests
 //
 
 import XCTest
 
-final class MatineeUITestsLaunchTests: XCTestCase {
+final class ManiteeUITestsLaunchTests: XCTestCase {
 
     override class var runsForEachTargetApplicationUIConfiguration: Bool {
         true
